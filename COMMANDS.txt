@@ -1,0 +1,121 @@
+AI ASSISTANT COMMANDS
+=====================
+
+Run the assistant:
+- python src/main.py
+
+Chat and basic commands:
+- hello
+- hi
+- hey
+- time
+- clock
+- date
+- today
+- exit
+- quit
+- stop
+- go to sleep
+
+Tasks:
+- add task finish homework
+- create task revise biology
+- remember to drink water
+- i need to submit my assignment
+- remind me to call my friend
+- show task
+- show tasks
+- my tasks
+- list tasks
+
+Notes:
+- add note exam starts at 9
+- note that physics chapter 3 is important
+- remember that my project deadline is Monday
+- show note
+- show notes
+- my notes
+- list notes
+
+Profile:
+- my name is YourName
+- set name YourName
+- i am YourName
+- my profile
+- show profile
+- who am i
+
+Voice:
+- speak faster
+- speak slower
+- set voice speed faster
+- set voice speed slower
+- voice rate faster
+- voice rate slower
+
+Study planning:
+- study math for 1 hour
+- study physics for 30 minutes
+- add study session study chemistry for 45 minutes
+- plan study study english for 20 minutes
+- show study plan
+- my study sessions
+- study schedule
+
+Activities:
+- Monday will be football
+- Tuesday activity is library study
+- On Saturday I will play cricket
+- show activities
+- my activities
+- activity schedule
+
+Focus mode:
+- start focus mode
+- focus mode on
+- enter focus
+- end focus mode
+- focus mode off
+- exit focus
+
+Productivity:
+- show dashboard
+- productivity stats
+- my productivity
+
+Open and close apps:
+- open chrome
+- browser
+- google chrome
+- close chrome
+- close browser
+- close google chrome
+- visual studio
+- vs code
+- open code
+- close visual studio
+- close vs code
+- close code
+- file explorer
+- open files
+- my computer
+
+Web search:
+- google python tutorial
+- youtube study music
+
+Context follow-up:
+- what about that
+- tell me more
+
+GUI buttons:
+- Stop Talking & Listen
+- Voice replies
+- Voice AI selector
+- Save Activity Report
+- Save Last Reply as PDF
+- CLEAR
+- EXECUTE
+
+Anything else:
+- If a command is not recognized, the assistant sends it to the AI service.

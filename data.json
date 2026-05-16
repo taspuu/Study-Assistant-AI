@@ -1,0 +1,230 @@
+{
+    "tasks": [
+        {
+            "text": "create task revised biology",
+            "created_at": "2026-05-15T21:57:56"
+        },
+        {
+            "text": "call my friend",
+            "created_at": "2026-05-15T21:58:05"
+        },
+        {
+            "text": "call alif",
+            "created_at": "2026-05-15T21:58:16"
+        },
+        {
+            "text": "finish home",
+            "created_at": "2026-05-15T22:32:41"
+        },
+        {
+            "text": "drink water",
+            "created_at": "2026-05-15T22:32:50"
+        },
+        {
+            "text": "submit my assignment",
+            "created_at": "2026-05-15T22:32:59"
+        },
+        {
+            "text": "create task reverse biology",
+            "created_at": "2026-05-15T22:33:10"
+        },
+        {
+            "text": "finish homework",
+            "created_at": "2026-05-15T22:40:00"
+        },
+        {
+            "text": "reverse revised biology",
+            "created_at": "2026-05-15T22:40:22"
+        },
+        {
+            "text": "drink water",
+            "created_at": "2026-05-15T22:40:50"
+        }
+    ],
+    "notes": [
+        "i like ai",
+        {
+            "text": "physics chapter 3 is important",
+            "created_at": "2026-05-15T21:58:52"
+        },
+        {
+            "text": "exam",
+            "created_at": "2026-05-15T22:41:33"
+        },
+        {
+            "text": "physics chapter 3 is important",
+            "created_at": "2026-05-15T22:41:44"
+        }
+    ],
+    "conversations": [
+        {
+            "user": "youtube study music",
+            "ai": "Opening YouTube results for study music",
+            "created_at": "2026-05-15T22:45:24"
+        },
+        {
+            "user": "save activity reports",
+            "ai": "Activity reports saved:\n\n Monday: football\n Saturday: play cricket\n\nAlso, Chrome is open with the search results for Python tutorial and YouTube is open with study music.",
+            "created_at": "2026-05-15T22:46:14"
+        },
+        {
+            "user": "tomorrow is physics exam so make a playlist",
+            "ai": "Creating playlist: Physics Exam Study Music. Adding tracks... \n\n1. Focus - Piano Music \n2. Study Time \n3. Chillin' \n4. Productivity \n5. Instrumental Study Music \n\nPlaylist created, playing now",
+            "created_at": "2026-05-15T22:46:36"
+        },
+        {
+            "user": "tomorrow is physics exam so make a plan for my physics study",
+            "ai": "**Physics Exam Study Plan (Tomorrow)**\n\n**Time:** 9:00 AM - 5:00 PM\n\n**Morning Session (9:00 AM - 12:00 PM)**\n\n1. **Review Notes** (9:00 AM - 9:30 AM)\n\t* Quickly go through your physics notes and textbook to refresh your memory on key concepts.\n2. **Practice Problems** (9:30 AM - 11:30 AM)\n\t* Start with multiple-choice questions to gauge your understanding of topics like motion, forces, energy, and momentum.\n3. **Break** (11:30 AM - 12:00 PM)\n\t* Take a short break to grab a snack, move around, and recharge.\n\n**Lunch Break (12:00 PM - 1:00 PM)**\n\n* Eat a nutritious meal and relax for an hour to avoid burnout.\n\n**Afternoon Session (1:00 PM - 4:00 PM)**\n\n1. **Focus on Weak Areas** (1:00 PM - 2:30 PM)\n\t* Identify areas where you need improvement and focus on practicing problems and examples.\n2. **Review Past Exams** (2:30 PM - 4:00 PM)\n\t* Look at past exam questions to get familiar with the format and difficulty level of the questions.\n3. **Final Review** (4:00 PM - 5:00 PM)\n\t* Summarize key concepts, formulas, and equations to ensure you understand the material.\n\n**Additional Tips:**\n\n* Stay hydrated and energized throughout the day.\n* Use flashcards to help you memorize key terms and concepts.\n* Don't hesitate to ask for help if you're struggling with a particular concept.\n\n**Good Luck on Your Physics Exam!**",
+            "created_at": "2026-05-15T22:46:57"
+        },
+        {
+            "user": "make a one day activity",
+            "ai": "**One Day Physics Exam Study Plan (Tomorrow)**\n\n1. **9:00 AM - 9:30 AM**: Quick Review (Last 30 minutes of key concepts)\n2. **9:30 AM - 10:30 AM**: Practice Problems (Chapter 1, 5)\n3. **10:30 AM - 10:50 AM**: Short Break\n4. **10:50 AM - 11:50 AM**: Past Year Questions (Identify weak areas)\n5. **11:50 AM - 12:50 PM**: Focus on Weak Areas (Practice problems)\n6. **12:50 PM - 1:00 PM**: Lunch Break\n7. **1:00 PM - 2:00 PM**: Mock Test (Simulate exam conditions)\n8. **2:00 PM - 2:30 PM**: Quick Review (Key concepts and formulas)\n9. **2:30 PM - 3:00 PM**: Mental Preparation (Visualization and motivation)\n10. **3:00 PM - 4:00 PM**: Final Practice (Easy and tough questions)",
+            "created_at": "2026-05-15T22:47:26"
+        },
+        {
+            "user": "make physics chapter 3",
+            "ai": "**Physics Chapter 3 Study Plan (Tomorrow)**\n\n**Time:** 9:00 AM - 5:00 PM\n\n**Segment 1: Review (9:00 AM - 10:00 AM)**\n\n- Review Chapter 3 notes (9:00 AM - 9:20 AM)\n- Go through solved examples (9:20 AM - 9:40 AM)\n- Discuss doubts (9:40 AM - 10:00 AM)\n\n**Segment 2: Practice (10:00 AM - 12:00 PM)**\n\n- Practice 20 problems from Chapter 3 (10:00 AM - 11:30 AM)\n- Take a 10-minute break\n- Practice 20 more problems (11:40 AM - 12:00 PM)\n\n**Segment 3: Revision (12:00 PM - 1:00 PM)**\n\n- Revise all solved problems for weak areas\n- Focus on weak topics\n\n**Segment 4: Mock Test (1:00 PM - 2:00 PM)**\n\n- Take a mock test (1:00 PM - 1:45 PM)\n- Review answers and weak areas (1:45 PM - 2:00 PM)\n\n**Segment 5: Last Minute Review (2:00 PM - 5:00 PM)**\n\n- Quick review of all chapters\n- Focus on weak areas\n- Positive self-talk and confidence-boosting activities",
+            "created_at": "2026-05-15T22:47:50"
+        },
+        {
+            "user": "physics chapter 3 review",
+            "ai": "**Physics Chapter 3 Review (Tomorrow)**\n\nTopic: Waves and Sound\n\n**Review Breakdown**\n\n1. **Wave Types**:\n\t* Review definitions of wave types (mechanical, electromagnetic, water, sound)\n\t* Practice identifying wave characteristics (amplitude, frequency, wavelength)\n2. **Wave Motion**:\n\t* Review wave propagation, reflection, refraction, and diffraction\n\t* Practice solving wave motion problems (e.g., superposition, interference)\n3. **Sound Waves**:\n\t* Review sound wave properties (frequency, wavelength, speed)\n\t* Practice calculating sound wave characteristics (e.g., pitch, loudness)\n4. **Interference and Diffraction**:\n\t* Review principles of interference (destructive and constructive) and diffraction\n\t* Practice solving problems involving interference and diffraction\n5. **Study Questions and Problems**:\n\t* Solve 5-7 practice problems from Chapter 3 to reinforce understanding\n\t* Review common pitfalls and tricky topics\n\n**Additional Tips**\n\n- Use notes, textbook, and online resources to review Chapter 3\n- Focus on understanding wave types, motion, and sound wave properties\n- Practice solving problems under timed conditions to simulate the exam\n\n**Review Session**\n\nAllocate 6 hours for review, with breaks in between. Use a timer to keep track of time.",
+            "created_at": "2026-05-15T22:48:16"
+        },
+        {
+            "user": "hello can you hear me",
+            "ai": "Hello tashvi! How can I help you?",
+            "created_at": "2026-05-16T11:25:44"
+        },
+        {
+            "user": "switch profile to",
+            "ai": "**Please enter the profile you'd like to switch to:**\n\n Options:\n 1. Guest\n 2. Student\n 3. Teacher\n\nEnter the number of your chosen profile:",
+            "created_at": "2026-05-16T11:25:56"
+        },
+        {
+            "user": "2",
+            "ai": "**Profile 2 activated**\n\n**Profile 2 Details:**\n- Name: Student\n- Goal: Ace Physics Exam\n- Current Task: Studying Physics Chapter 3",
+            "created_at": "2026-05-16T11:26:21"
+        },
+        {
+            "user": "hello can you hear me",
+            "ai": "Hello taspi! How can I help you?",
+            "created_at": "2026-05-16T11:27:33"
+        },
+        {
+            "user": "google python tutor",
+            "ai": "Searching Google for python tutor",
+            "created_at": "2026-05-16T11:27:44"
+        },
+        {
+            "user": "focus mode activate",
+            "ai": "**Focus Mode Activated**\n\nYou are now in a distraction-free environment, optimized for productivity.\n\n **Current Tasks:**\n\n1. Finish studying for Physics Exam\n2. Review Python Tutorial\n3. Complete other tasks...\n\nStay focused!",
+            "created_at": "2026-05-16T11:27:59"
+        },
+        {
+            "user": "tutori",
+            "ai": "**Search results for python tutor:** \n\n1. Codecademy Python Course\n2. Python.org Tutorial\n3. W3Schools Python Tutorial\n4. Python Tutor by Google\n5. Udemy Python Course\n\nWhich one would you like to explore?",
+            "created_at": "2026-05-16T11:28:24"
+        },
+        {
+            "user": "number 2",
+            "ai": "**You selected the 2nd result:**\n\n **\"Google's Python Class\"**\n\nA free online tutorial to learn the Python programming language. This tutorial is geared towards beginners and covers the basics of Python programming.\n\n **Would you like more information or resources about this topic?**",
+            "created_at": "2026-05-16T11:28:53"
+        },
+        {
+            "user": "open this topic",
+            "ai": "Hello taspi! How can I help you?",
+            "created_at": "2026-05-16T11:29:12"
+        },
+        {
+            "user": "open this python topic",
+            "ai": "Hello taspi! How can I help you?",
+            "created_at": "2026-05-16T11:29:22"
+        },
+        {
+            "user": "hello can you hear me",
+            "ai": "Hello taspi! How can I help you?",
+            "created_at": "2026-05-16T11:30:51"
+        },
+        {
+            "user": "make a 7 days routine for me",
+            "ai": "Here's a 7-day routine for you, tailored for a Python programming schedule. Feel free to adjust it according to your needs and preferences.\n\n**Day 1: Monday**\n\n* 8:00 AM - 9:00 AM: Breakfast and morning routine\n* 9:00 AM - 12:00 PM: Study Python basics (data types, variables, control structures, functions)\n* 12:00 PM - 1:00 PM: Lunch break\n* 1:00 PM - 3:00 PM: Practice coding on LeetCode or HackerRank (focus on basic Python problems)\n* 3:00 PM - 4:00 PM: Take a break and relax\n* 4:00 PM - 6:00 PM: Work on a personal Python project or contribute to an open-source project on GitHub\n\n**Day 2: Tuesday**\n\n* 8:00 AM - 9:00 AM: Breakfast and morning routine\n* 9:00 AM - 12:00 PM: Study object-oriented programming (classes, objects, inheritance)\n* 12:00 PM - 1:00 PM: Lunch break\n* 1:00 PM - 3:00 PM: Practice coding on LeetCode or HackerRank (focus on object-oriented programming problems)\n* 3:00 PM - 4:00 PM: Take a break and relax\n* 4:00 PM - 6:00 PM: Work on a personal Python project or contribute to an open-source project on GitHub\n\n**Day 3: Wednesday**\n\n* 8:00 AM - 9:00 AM: Breakfast and morning routine\n* 9:00 AM - 12:00 PM: Study file input/output and data structures (lists, dictionaries, sets)\n* 12:00 PM - 1:00 PM: Lunch break\n* 1:00 PM - 3:00 PM: Practice coding on LeetCode or HackerRank (focus on data structures and file input/output problems)\n* 3:00 PM - 4:00 PM: Take a break and relax\n* 4:00 PM - 6:00 PM: Work on a personal Python project or contribute to an open-source project on GitHub\n\n**Day 4: Thursday**\n\n* 8:00 AM - 9:00 AM: Breakfast and morning routine\n* 9:00 AM - 12:00 PM",
+            "created_at": "2026-05-16T11:31:03"
+        },
+        {
+            "user": "make a 30 days plan break",
+            "ai": "Here's a 30-day plan with a focus on Python programming, broken down into four weeks with a week-long break in between:\n\n**Week 1: Python Basics**\n\nDay 1-5:\n\n- Learn basic syntax and data types in Python (strings, integers, lists, dictionaries, etc.)\n- Practice basic operators and control structures (if-else, for loops, while loops)\n- Write code to solve basic problems on platforms like LeetCode or HackerRank\n\nDay 6-7:\n- Learn about functions in Python and practice creating custom functions\n- Understand how to use the built-in data structures such as sets and tuples\n\n**Week 2: Python Advanced Topics**\n\nDay 8-14:\n\n- Study object-oriented programming in Python (classes, inheritance, polymorphism)\n- Learn about advanced control structures (try-except blocks, lambda functions)\n- Practice working with external libraries like NumPy and Matplotlib\n\nDay 15-16:\n- Learn about working with files and directories in Python\n- Study about regular expressions in Python\n\nDay 17-18:\n- Practice working with databases in Python\n- Learn about working with APIs in Python\n\nDay 19-20:\n- Study about async programming in Python\n- Learn about working with web development frameworks like Flask or Django\n\n**Break Day**: No coding for a week. Take this time to relax, learn other skills, or focus on real-world problems.\n\n**Week 3: Project Development**\n\nDay 21-25:\n\n- Start working on a project of your choice (game development, data analysis, web development, etc.)\n- Use the skills you've learned so far to implement your project\n- Write clean and maintainable code\n\nDay 26-27:\n- Learn about testing and debugging your code\n- Practice using testing frameworks like PyUnit or Nose\n\nDay 28:\n- Refactor and optimize your code for better performance\n- Learn about profiling and benchmarking your code\n\n**Week 4: Project Polish**\n\nDay 29-30:\n\n- Focus on polishing your project (adding user interface, documentation, etc.)\n- Learn about deploying your project to a production environment\n- Learn about continuous integration and deployment (CI/CD)\n\nFeel free to adjust this plan as you see fit. Remember to take breaks and practice consistently to maximize your learning experience.",
+            "created_at": "2026-05-16T11:31:39"
+        }
+    ],
+    "profile": {
+        "name": "taspi",
+        "voice_rate": "250",
+        "focus_mode": "false",
+        "voice_name": "Microsoft Mark - English (United States)",
+        "pending_activity_day": ""
+    },
+    "study_sessions": [
+        {
+            "subject": "math",
+            "duration": 5,
+            "date": "2026-04-18",
+            "completed": false
+        },
+        {
+            "subject": "math",
+            "duration": 5,
+            "date": "2026-04-18",
+            "completed": false
+        },
+        {
+            "subject": "for physics",
+            "duration": 120,
+            "date": "2026-04-18",
+            "completed": false
+        }
+    ],
+    "activities": [
+        {
+            "activity": "play cricket",
+            "day": "Sunday",
+            "date": "2026-05-17",
+            "duration": null,
+            "created_at": "2026-05-15T22:01:05",
+            "completed": false
+        },
+        {
+            "activity": "play cricket",
+            "day": "Sunday",
+            "date": "2026-05-17",
+            "duration": null,
+            "created_at": "2026-05-15T22:01:05",
+            "completed": false
+        },
+        {
+            "activity": "football",
+            "day": "Monday",
+            "date": "2026-05-18",
+            "duration": null,
+            "created_at": "2026-05-15T22:01:14",
+            "completed": false
+        },
+        {
+            "activity": "football",
+            "day": "Monday",
+            "date": "2026-05-18",
+            "duration": null,
+            "created_at": "2026-05-15T22:43:14",
+            "completed": false
+        },
+        {
+            "activity": "play cricket",
+            "day": "Saturday",
+            "date": "2026-05-16",
+            "duration": null,
+            "created_at": "2026-05-15T22:43:31",
+            "completed": false
+        }
+    ]
+}
